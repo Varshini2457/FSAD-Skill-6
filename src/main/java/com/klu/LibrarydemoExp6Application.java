@@ -8,5 +8,6 @@ public class LibrarydemoExp6Application {
 
 	public static void main(String[] args) {
 		SpringApplication.run(LibrarydemoExp6Application.class, args);
+		System.out.println("Project is Running..!!");
 	}
 }
